@@ -1,5 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Serif&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
 
+* {
+  box-sizing: border-box;
+}
+
+
 body {
   margin: 0;
   display: flex;
@@ -19,16 +24,17 @@ body {
 }
 
 .photo {
-  background: url(./asset/man-bw.jpg);
+  background: url(./asset/Tanish.png);
   height: 350px;
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
   background-size: cover;
+  box-shadow: 1px 1px 2px 1px #818181;
 }
 
 .name {
-  color: rgb(255, 89, 89);
+  color: rgb(255, 255, 255);
   font-family: "Playfair Display", serif;
   font-size: 2.2rem;
   width: 300px;
@@ -42,7 +48,7 @@ body {
   padding: 20px;
   padding-left: 50px;
   background-color: white;
-  box-shadow: 1px 1px 3px 1px;
+  box-shadow: 1px 1px 3px 1px #818181;
 }
 
 .aboutMeHeader {
@@ -59,6 +65,59 @@ body {
 .socialIcon {
   width: 20px;
   height: auto;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+}
+
+.myWork {
+  display: flex;
+  flex-direction: column;
+  margin: 50px 300px;
+}
+
+.myWorkGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, 250px);
+  grid-auto-rows: 1fr;
+  column-gap: 80px;
+  row-gap: 40px;
+}
+
+.myWorkHeading {
+  font-family: "Playfair Display", serif;
+}
+
+.project {
+  display: flex;
+  flex-direction: column;
+  width: 250px;
+  padding: 10px;
+  box-shadow: 1px 1px 2px 1px #818181;
+}
+
+.projectScreenshot {
+  box-shadow: 1px 1px 2px 1px #818181;
+  width: 230px;
+  height: 115px;
+  object-fit: contain;
+}
+
+.projectNameContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.projectName {
+  font-size: 1.3rem;
+  margin: 8px 0px;
+}
+
+.projectDescription {
+  margin: 0;
 }
 
 @media (width <= 600px) {
